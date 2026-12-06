@@ -31,3 +31,5 @@ Push to GitHub, then either:
 
 ## Reddit / Devvit
 The store layer (`server/store.js`) only uses HINCRBY/HSETNX/LPUSH-style commands, so the game logic in `server/index.js` ports to a Devvit Web server by swapping in `redis` from `@devvit/web/server` and replacing the `x-uid` header with the Reddit user id.
+## Live Demo
+Check out the live app here: [https://hivemind-id15.onrender.com]
