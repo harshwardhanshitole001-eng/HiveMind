@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: hivemind-daily
+    runtime: node
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: REDIS_URL
+        sync: false
+      - key: ADMIN_KEY
+        generateValue: true
